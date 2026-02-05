@@ -1,0 +1,28 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info/
+
+# Virtual environments
+.venv/
+# Project-specific files to ignore
+main.py
+# Jupyter
+.ipynb_checkpoints/
+
+# Mac
+.DS_Store
+ßß
+# IDE
+.idea/
+
+# Ignore tooling (keep repo clean)
+.python-version
+pyproject.toml
+uv.lock
+
+# Ignore nested clone
+#ds_interns_project_1_2026_q1/
